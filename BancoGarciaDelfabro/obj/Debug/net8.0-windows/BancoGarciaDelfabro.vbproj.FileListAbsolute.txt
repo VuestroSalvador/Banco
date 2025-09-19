@@ -1,0 +1,17 @@
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\bin\Debug\net8.0-windows\BancoGarciaDelfabro.exe
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\bin\Debug\net8.0-windows\BancoGarciaDelfabro.deps.json
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\bin\Debug\net8.0-windows\BancoGarciaDelfabro.runtimeconfig.json
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\bin\Debug\net8.0-windows\BancoGarciaDelfabro.dll
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\bin\Debug\net8.0-windows\BancoGarciaDelfabro.pdb
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.Form1.resources
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.vbproj.GenerateResource.cache
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.AssemblyInfoInputs.cache
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.AssemblyInfo.vb
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.vbproj.CoreCompileInputs.cache
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.dll
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\refint\BancoGarciaDelfabro.dll
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.pdb
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.genruntimeconfig.cache
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\ref\BancoGarciaDelfabro.dll
+C:\Users\Salvador\source\repos\BancoGarciaDelfabro\BancoGarciaDelfabro\obj\Debug\net8.0-windows\BancoGarciaDelfabro.Form2.resources
